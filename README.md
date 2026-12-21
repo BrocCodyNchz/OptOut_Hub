@@ -39,6 +39,10 @@ npm run build
 - [State of Surveillance](https://stateofsurveillance.org/guides/advanced/people-search-master-list/)
 - [California CPPA Data Broker Registry](https://cppa.ca.gov/data_broker_registry/)
 
+## Related Open-Source Tools
+
+- [f*ck Data Brokers](https://databrokers.dev/) ([source](https://github.com/gary23w/f-ck_data_brokers)) — Free, MIT-licensed local CLI and MCP server for sending and tracking privacy-rights requests using public California, Oregon, and Texas registry data. It cannot verify that a broker actually deleted data.
+
 ## Privacy
 
 This app does not collect or store your personal information. All tracking is stored locally in your browser. Opt-out links open on the brokers' own sites—we do not submit requests on your behalf.
